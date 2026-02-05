@@ -11,6 +11,8 @@
   - function/process_concept.md
 ### Документирование кода (auto)
 - doc
+  - по каждому модулю
+    - quadstore_io.md
   - algorithm
 ### Материалы
 - info напрямую не относящиеся к проекту
