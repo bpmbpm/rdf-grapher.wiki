@@ -1,8 +1,14 @@
-Проектные и аналитика
+## folders
+### Проектные и аналитика
 - design
+  - main.md (основные блоки)
+  - store/store_concept_v3.md
 - analysis
   - [new_individ_process.md](https://github.com/bpmbpm/rdf-grapher/blob/main/ver9b/analysis/new_individ_process.md)
-Требования
+### Требования
 - requirements
-Документирование кода
+### Документирование кода (auto)
 - doc
+### Материалы
+- info
+  - anatomy_of_bpms.md
