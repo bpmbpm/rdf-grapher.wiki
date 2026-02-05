@@ -11,6 +11,7 @@
   - function/process_concept.md
 ### Документирование кода (auto)
 - doc
+  - algorithm
 ### Материалы
 - info напрямую не относящиеся к проекту
   - anatomy_of_bpms.md
