@@ -1,9 +1,9 @@
 ## folders
 ### Проектные и аналитика
-- design
+- design (проектные решения)
   - main.md (основные блоки)
   - store/store_concept_v3.md
-- analysis
+- analysis (исследования)
   - [new_individ_process.md](https://github.com/bpmbpm/rdf-grapher/blob/main/ver9b/analysis/new_individ_process.md) именования идентификаторов 
 ### Требования
 - requirements
