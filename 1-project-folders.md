@@ -1,4 +1,5 @@
 ## folders
+file_naming.md см. /requirements/file_naming.md
 ### Проектные и аналитика
 - design (проектные решения)
   - main.md (основные блоки)
