@@ -1,1 +1,1 @@
-Welcome to the rdf-grapher wiki!
+rdf-grapher wiki для ver9+
